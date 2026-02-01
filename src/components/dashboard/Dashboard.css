@@ -1,0 +1,76 @@
+.sidebar {
+  width: 253px;
+  padding: 20px;
+  height: 600px;
+  border: 1px solid dodgerblue;
+  transition: width 1s ease;
+}
+
+.sidebar.collapse {
+  width: 80px;
+  transition: width 1s ease;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.top button {
+  border: none;
+  background-color: white;
+  width: 45px;
+  font-size: 45px;
+  color: rgba(1, 64, 109, 1);
+}
+
+.top h1 {
+  color: rgba(1, 64, 109, 1);
+  white-space: nowrap;
+  transition: 
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.sidebar.collapse .top h1 {
+  opacity: 0;
+  transform: translateX(-10px);
+  pointer-events: none;
+}
+
+.lists li{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding-bottom: 25px;
+  
+}
+
+.lists a{
+  color: gray;
+  white-space: nowrap;
+  transition: 
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.sidebar.collapse .lists a {
+  opacity: 0;
+  transform: translateX(-5px);
+  pointer-events: none;
+  width: 0;             
+  overflow: hidden;   
+}
+
+.icon {
+  min-width: 32px;   
+  font-size: 30px;
+  color: gray;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+
